@@ -43,10 +43,7 @@
 ;
 
 /* Custom pale blue background */
-body {
-    background-color: #EDF1EB;
-}
-
-html {
-    background-color: #EDF1EB;
+:root {
+    --global-bg-color: #EDF1EB;
+    --global-footer-bg-color: #EDF1EB;
 }
