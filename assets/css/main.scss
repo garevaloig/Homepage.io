@@ -44,6 +44,12 @@
 
 /* Custom pale blue background */
 :root {
-    --global-bg-color: #C5E0E5;
-    --global-footer-bg-color: #C5E0E5;
+    --global-bg-color: #D1E5E8;
+    --global-footer-bg-color: #D1E5E8;
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+    --global-bg-color: #336264;
+    --global-footer-bg-color: #336264;
 }
